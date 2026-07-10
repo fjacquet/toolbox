@@ -7,7 +7,7 @@
 
 [![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge)](https://github.com/fjacquet)
 [![Open Source](https://img.shields.io/badge/Open-Source-brightgreen?style=for-the-badge&logo=github)](https://github.com/fjacquet)
-[![Tools](https://img.shields.io/badge/Tools-31-0078D4?style=for-the-badge)](https://github.com/fjacquet)
+[![Tools](https://img.shields.io/badge/Tools-35-0078D4?style=for-the-badge)](https://github.com/fjacquet)
 [![Client Side](https://img.shields.io/badge/Client--Side-No%20Telemetry-orange?style=for-the-badge)](https://github.com/fjacquet)
 
 *Click any icon to launch the tool*
@@ -231,6 +231,21 @@
 <br><br>
 </td>
 </tr>
+<tr>
+<td width="25%" align="center" valign="top">
+<br>
+<a href="https://fjacquet.github.io/ppdm-report/">
+  <img src="assets/icons/ppdm-report.png" width="64" height="64" alt="ppdm-report">
+</a>
+<br><br>
+<a href="https://fjacquet.github.io/ppdm-report/"><b>ppdm-report</b></a>
+<br><br>
+<sub>Drop a Dell Live Optics PowerProtect Data Manager <code>.xlsx</code> extract and get a professional, multilingual backup dashboard with one-click PPTX and HTML export — 100% client-side, your workbook never leaves the browser</sub>
+<br>
+<sup><i>Dell · PowerProtect · Reporting</i></sup>
+<br><br>
+</td>
+</tr>
 </table>
 
 ---
@@ -401,6 +416,45 @@
 </td>
 </tr>
 <tr>
+<td width="25%" align="center" valign="top">
+<br>
+<a href="https://fjacquet.github.io/vmware_licenses_exporter/">
+  <img src="assets/icons/vmware_licenses_exporter.png" width="64" height="64" alt="vmware_licenses_exporter">
+</a>
+<br><br>
+<a href="https://fjacquet.github.io/vmware_licenses_exporter/"><b>vmware_licenses_exporter</b></a>
+<br><br>
+<sub>Prometheus + OTLP exporter for VMware vSphere licensing — polls the vCenter <code>LicenseManager</code> across multiple vCenters and normalizes capacity, usage, and expiration into the shared <code>license_</code> schema. Single Go binary</sub>
+<br>
+<sup><i>VMware · Licensing · Prometheus · CLI</i></sup>
+<br><br>
+</td>
+<td width="25%" align="center" valign="top">
+<br>
+<a href="https://fjacquet.github.io/m365_licenses_exporter/">
+  <img src="assets/icons/m365_licenses_exporter.png" width="64" height="64" alt="m365_licenses_exporter">
+</a>
+<br><br>
+<a href="https://fjacquet.github.io/m365_licenses_exporter/"><b>m365_licenses_exporter</b></a>
+<br><br>
+<sub>Prometheus + OTLP exporter for Microsoft 365 licensing — polls the Microsoft Graph <code>subscribedSkus</code> API across multiple tenants and normalizes seat and entitlement data into the shared <code>license_</code> schema. Single Go binary</sub>
+<br>
+<sup><i>Microsoft 365 · Licensing · Prometheus · CLI</i></sup>
+<br><br>
+</td>
+<td width="25%" align="center" valign="top">
+<br>
+<a href="https://fjacquet.github.io/veeam_licenses_exporter/">
+  <img src="assets/icons/veeam_licenses_exporter.png" width="64" height="64" alt="veeam_licenses_exporter">
+</a>
+<br><br>
+<a href="https://fjacquet.github.io/veeam_licenses_exporter/"><b>veeam_licenses_exporter</b></a>
+<br><br>
+<sub>Prometheus + OTLP exporter for Veeam Backup Enterprise Manager licensing — polls the <code>/api/licensing</code> resource across Enterprise Managers and normalizes capacity, usage, and expiration into the shared <code>license_</code> schema. Single Go binary</sub>
+<br>
+<sup><i>Veeam · Licensing · Prometheus · CLI</i></sup>
+<br><br>
+</td>
 <td width="25%" align="center" valign="top">
 <br>
 <a href="https://fjacquet.github.io/ppdm2jira/">
