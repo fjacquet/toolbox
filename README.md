@@ -126,11 +126,11 @@
 <tr>
 <td width="25%" align="center" valign="top">
 <br>
-<a href="https://store.srv1023035.hstgr.cloud/review">
+<a href="https://fjacquet.github.io/store-predict/">
   <img src="assets/icons/store-predict.png" width="64" height="64" alt="StorePredict">
 </a>
 <br><br>
-<a href="https://store.srv1023035.hstgr.cloud/review"><b>StorePredict</b></a>
+<a href="https://fjacquet.github.io/store-predict/"><b>StorePredict</b></a>
 <br><br>
 <sub>Upload LiveOptics or RVTools exports and get instant Dell PowerStore / PowerVault / PowerFlex sizing recommendations</sub>
 <br>
