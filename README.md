@@ -7,7 +7,7 @@
 
 [![Made with Love](https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge)](https://github.com/fjacquet)
 [![Open Source](https://img.shields.io/badge/Open-Source-brightgreen?style=for-the-badge&logo=github)](https://github.com/fjacquet)
-[![Tools](https://img.shields.io/badge/Tools-35-0078D4?style=for-the-badge)](https://github.com/fjacquet)
+[![Tools](https://img.shields.io/badge/Tools-36-0078D4?style=for-the-badge)](https://github.com/fjacquet)
 [![Client Side](https://img.shields.io/badge/Client--Side-No%20Telemetry-orange?style=for-the-badge)](https://github.com/fjacquet)
 
 *Click any icon to launch the tool*
@@ -243,6 +243,19 @@
 <sub>Drop a Dell Live Optics PowerProtect Data Manager <code>.xlsx</code> extract and get a professional, multilingual backup dashboard with one-click PPTX and HTML export — 100% client-side, your workbook never leaves the browser</sub>
 <br>
 <sup><i>Dell · PowerProtect · Reporting</i></sup>
+<br><br>
+</td>
+<td width="25%" align="center" valign="top">
+<br>
+<a href="https://fjacquet.github.io/asup-reader/">
+  <img src="assets/icons/asup-reader.png" width="64" height="64" alt="asup-reader">
+</a>
+<br><br>
+<a href="https://fjacquet.github.io/asup-reader/"><b>asup-reader</b></a>
+<br><br>
+<sub>Turn Dell Data Domain ASUP files into a customer deck (PPTX) and an Excel workbook, with a findings dashboard — 100% client-side, no ASUP content ever leaves the browser</sub>
+<br>
+<sup><i>Dell · Data Domain · Reporting</i></sup>
 <br><br>
 </td>
 </tr>
